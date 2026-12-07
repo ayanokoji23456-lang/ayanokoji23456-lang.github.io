@@ -8,10 +8,13 @@ const os = require('os');
 const ROOT = __dirname;
 const CATALOG_FILE = path.join(ROOT, 'produtos.json');
 const UPLOAD_DIR = path.join(ROOT, 'floricultura files');
-const PIN_FILE = path.join(ROOT, 'painel.pin');
 const PORT = Number(process.env.PORT) || 3000;
 const HOST = process.env.HOST || '0.0.0.0';
-let panelPin = process.env.PANEL_PIN || '1234';
+const panelPin = process.env.PANEL_PIN || '';
+if (panelPin.length < 12) {
+    console.error('Configure PANEL_PIN com pelo menos 12 caracteres nas variáveis do servidor.');
+    process.exit(1);
+}
 const sessions = new Map();
 const app = express();
 const upload = multer({
@@ -127,11 +130,7 @@ app.post('/api/product', requireSession, upload.array('images'), async (request,
 });
 
 app.post('/api/change-pin', requireSession, (request, response) => {
-    if (request.body.current !== panelPin) return response.status(401).json({ error: 'PIN atual incorreto.' });
-    if (!request.body.next || String(request.body.next).length < 4) return response.status(400).json({ error: 'O novo PIN precisa ter pelo menos 4 caracteres.' });
-    panelPin = String(request.body.next);
-    fs.writeFile(PIN_FILE, panelPin, 'utf8').catch(() => {});
-    response.json({ ok: true });
+    response.status(400).json({ error: 'Altere PANEL_PIN nas variáveis do app Hostinger e reinicie o servidor.' });
 });
 
 app.use((error, request, response, next) => {
@@ -140,9 +139,6 @@ app.use((error, request, response, next) => {
 });
 
 fs.mkdir(UPLOAD_DIR, { recursive: true }).then(async () => {
-    if (!process.env.PANEL_PIN) {
-        try { panelPin = (await fs.readFile(PIN_FILE, 'utf8')).trim() || panelPin; } catch {}
-    }
     app.listen(PORT, HOST, () => {
         const addresses = Object.values(os.networkInterfaces()).flat().filter((address) => address && address.family === 'IPv4' && !address.internal).map((address) => `http://${address.address}:${PORT}`);
         console.log(`Pétala disponível em http://localhost:${PORT}`);
