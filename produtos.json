@@ -92,6 +92,32 @@
     ],
     "mais-vendidos": [
       {
+        "titulo": "Buquê Afeto",
+        "descricao": "Buquê de astromélias com mosquitinho.",
+        "preco": 45,
+        "imagens": [
+          "floricultura files/1791312474105-092703d759.webp",
+          "floricultura files/1791312474106-afa5a24bc1.webp",
+          "floricultura files/1791312474106-ae5d92b00b.webp",
+          "floricultura files/1791312474106-e2aca7a843.webp",
+          "floricultura files/1791312474106-0f1fcecfee.webp",
+          "floricultura files/1791312497511-7be5e41efd.webp",
+          "floricultura files/1791312497511-315b9cdc70.webp"
+        ]
+      },
+      {
+        "titulo": "Mini Buquê Afeto",
+        "descricao": "Mini buquê de astromélias com mosquitinho.",
+        "preco": 25,
+        "imagens": [
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.57.jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(1).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(2).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(3).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58.jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê elegância",
         "descricao": "buquê de rosas com aspargos",
         "preco": 120,
@@ -123,32 +149,6 @@
           "buquê de lírio/whatsapp image 2026-09-10 at 18.21.37(2).webp",
           "buquê de lírio/whatsapp image 2026-09-10 at 18.21.37(3).webp",
           "buquê de lírio/whatsapp image 2026-09-10 at 18.21.37.webp"
-        ]
-      },
-      {
-        "titulo": "Buquê Afeto",
-        "descricao": "Buquê de astromélias com mosquitinho.",
-        "preco": 45,
-        "imagens": [
-          "floricultura files/1791312474105-092703d759.webp",
-          "floricultura files/1791312474106-afa5a24bc1.webp",
-          "floricultura files/1791312474106-ae5d92b00b.webp",
-          "floricultura files/1791312474106-e2aca7a843.webp",
-          "floricultura files/1791312474106-0f1fcecfee.webp",
-          "floricultura files/1791312497511-7be5e41efd.webp",
-          "floricultura files/1791312497511-315b9cdc70.webp"
-        ]
-      },
-      {
-        "titulo": "Mini Buquê Afeto",
-        "descricao": "Mini buquê de astromélias com mosquitinho.",
-        "preco": 25,
-        "imagens": [
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.57.jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(1).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(2).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(3).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58.jpeg"
         ]
       },
       {
