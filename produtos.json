@@ -105,7 +105,7 @@
       {
         "titulo": "Buquê Luz",
         "descricao": "Buquê de rosas, girassóis, mosquitinho, flores do campo e aspargos.",
-        "preco": 70,
+        "preco": 76,
         "imagens": [
           "floricultura files/mu3.webp",
           "floricultura files/mu2.webp",
@@ -161,7 +161,7 @@
       {
         "titulo": "Buquê Docilidade",
         "descricao": "Buquê de rosas, astromélias e mosquitinho.",
-        "preco": 70,
+        "preco": 76,
         "imagens": [
           "floricultura files/1793729842664-6f4e3eb3c4.webp",
           "floricultura files/1793729842664-da5c2eb22b.webp",
@@ -672,7 +672,7 @@
     {
       "titulo": "Cesta de Cervejas com Suculenta",
       "descricao": "Cesta contém: 2 cervejas, pacote de amendoim e uma suculenta. Somente +18.",
-      "preco": 70,
+      "preco": 76,
       "imagens": [
         "floricultura files/1790096826671-79691e4007.webp",
         "floricultura files/1790096826671-475d8bea77.webp",
