@@ -206,6 +206,18 @@
     ],
     "mini": [
       {
+        "titulo": "Mini Buquê Afeto",
+        "descricao": "Mini buquê de astromélias com mosquitinho.",
+        "preco": 25,
+        "imagens": [
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.57.jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(1).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(2).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(3).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58.jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê de girassol e mosquitnho",
         "descricao": "...",
         "preco": 35,
