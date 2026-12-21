@@ -153,6 +153,15 @@
         ]
       },
       {
+        "titulo": "Buquê Tradicional Médio",
+        "descricao": "Buquê com rosas vermelhas, ruscus, mosquitinho e aspargos, em tamanho médio e com quantidades reduzidas.",
+        "preco": 70,
+        "imagens": [
+          "floricultura files/trad. medio/WhatsApp Image 2026-11-21 at 14.33.48(1).jpeg",
+          "floricultura files/trad. medio/WhatsApp Image 2026-11-21 at 14.33.48.jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê Encanto",
         "descricao": "Buquê com lírio de São José, mosquitinho, rosas vermelhas e eucalipto.",
         "preco": 150,
