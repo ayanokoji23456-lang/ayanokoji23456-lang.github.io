@@ -4,7 +4,7 @@
       {
         "titulo": "Buquê de Rosas Brancas com eucalipto",
         "descricao": "Buquê com rosas brancas, eucalipto, mosquitinho e finalizado com fita de cetim.",
-        "preco": 190,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793733614407-068caa7f2d.webp",
           "floricultura files/1793733614407-7925e5f359.webp",
@@ -18,7 +18,7 @@
       {
         "titulo": "Buquê de Rosas e Flores do Campo",
         "descricao": "Buquê de rosas, mini rosas, mix de flores do campo, mosquitinho, folhagem seca marrom, eucalipto e finalizado com fita de cetim.",
-        "preco": 220,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793733812879-56f5047644.webp",
           "floricultura files/1793733812879-b9cf00cdd8.webp"
@@ -27,7 +27,7 @@
       {
         "titulo": "Mini Buquê de Astromélia",
         "descricao": "Mini buquê de mão. Buquê de astromélias, mosquitinho e finalizado com fita de cetim. (Opção para fotos e casamento no civil).",
-        "preco": 35,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793732476995-ee030dc743.webp",
           "floricultura files/1793732476995-5e513c98e1.webp",
@@ -41,25 +41,37 @@
       {
         "titulo": "Buquê de Astromélias",
         "descricao": "Buquê de astromélias, fantasia ou mosquitinho e finalizado com fita de cetim.",
-        "preco": 45,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793732578708-ffbe06b0b9.webp",
           "floricultura files/1793732578708-f1b9f8b4c8.webp"
         ]
       },
       {
-        "titulo": "Buquê de Rosas e Astromélias",
-        "descricao": "Buquê com 18 rosas, astromélias e finalizado com fita de cetim.",
-        "preco": 170,
+        "titulo": "Buquê de lírio com flores do campo",
+        "descricao": "Buquê de lírio com flores do campo azul, rosas, mosquitinhos, e finalizado com fita de cetim.",
+        "preco": "Sob orçamento",
         "imagens": [
-          "floricultura files/1793732841155-c4600092ba.webp",
-          "floricultura files/1793732841156-55c88b34ba.webp"
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.13.09(1).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.13.09(2).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.13.09(3).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.13.09.jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.13.10(1).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.41.32(1).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-10-21 at 11.41.32.jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-17 at 11.49.38(2).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.17(1).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.17(2).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.17.jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.18(1).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.18(2).jpeg",
+          "floricultura files/azul/WhatsApp Image 2026-11-21 at 14.21.18.jpeg"
         ]
       },
       {
         "titulo": "Buquê de Calla",
         "descricao": "Buquê de calas ou copo de leite e finalizado com fita de cetim.",
-        "preco": 90,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793732689684-3a13eecbab.webp",
           "floricultura files/1793732689685-714a99e5c6.webp",
@@ -69,7 +81,7 @@
       {
         "titulo": "Buquê de Lírio Dobrado",
         "descricao": "Buquê de lírio dobrado e finalizado com fita de cetim.",
-        "preco": 140,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793732769920-9ee484f16c.webp",
           "floricultura files/1793732769920-c1aebd6637.webp",
@@ -79,7 +91,7 @@
       {
         "titulo": "Buquê de Rosa com ruscus",
         "descricao": "Buquê com rosas brancas, ruscus, mosquitinho e finalizado com fita de cetim.",
-        "preco": 180,
+        "preco": "Sob orçamento",
         "imagens": [
           "floricultura files/1793733269421-9f8b57ef3f.webp",
           "floricultura files/1793733269421-40a968783e.webp",
