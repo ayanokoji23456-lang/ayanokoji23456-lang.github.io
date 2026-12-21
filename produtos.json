@@ -140,6 +140,18 @@
         ]
       },
       {
+        "titulo": "Mini Buquê Afeto",
+        "descricao": "Mini buquê de astromélias com mosquitinho.",
+        "preco": 25,
+        "imagens": [
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.57.jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(1).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(2).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(3).jpeg",
+          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58.jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê Tradicional",
         "descricao": "Buquê com rosas vermelhas, ruscus, mosquitinho e aspargos.",
         "preco": 136,
@@ -202,21 +214,23 @@
           "floricultura files/1793731550669-f03d547b79.webp",
           "floricultura files/1793731550669-894d319442.webp"
         ]
+      },
+      {
+        "titulo": "Buquê Harmonia Médio",
+        "descricao": "Buquê com rosas vermelhas, girassóis, mosquitinho, aspargos e avencão, em tamanho médio e com quantidades reduzidas.",
+        "preco": 70,
+        "imagens": [
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.23.webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.23(1).webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.24.webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.24(1).webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.24(2).webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.24(3).webp",
+          "floricultura files/harmonia/WhatsApp Image 2026-09-12 at 14.21.24(4).webp"
+        ]
       }
     ],
     "mini": [
-      {
-        "titulo": "Mini Buquê Afeto",
-        "descricao": "Mini buquê de astromélias com mosquitinho.",
-        "preco": 25,
-        "imagens": [
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.57.jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(1).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(2).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58(3).jpeg",
-          "floricultura files/afeto mini/WhatsApp Image 2026-12-21 at 11.39.58.jpeg"
-        ]
-      },
       {
         "titulo": "Buquê de girassol e mosquitnho",
         "descricao": "...",
