@@ -386,6 +386,10 @@ img {
             stroke-width: 2;
         }
 
+        .banner-action:nth-child(3) svg {
+            fill: #42634a;
+        }
+
         .banner-address {
             max-width: 190px;
             border-color: transparent;
