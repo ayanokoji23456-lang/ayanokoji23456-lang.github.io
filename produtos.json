@@ -662,7 +662,7 @@
     {
       "titulo": "Mini café da manhã",
       "descricao": "Cesta contém: suco, bolinho, geleia, açúcar, xícara de porcelana com pires e colher, chá, adoçante, biscoito e suculenta.",
-      "preco": 65,
+      "preco": 68,
       "imagens": [
         "ce110.webp",
         "ce111.webp"
@@ -803,14 +803,14 @@
     {
       "titulo": "Cafézinho & Mini Buquê",
       "descricao": "Cesta contém: torrada, bolachas, suco, cappuccino solúvel, kit de xícara, pires e colher e um mini buquê.",
-      "preco": 78,
+      "preco": 86,
       "imagens": [
-        "ce10.webp",
-        "ce11.webp",
-        "ce12.webp",
-        "ce13.webp",
-        "ce14.webp",
-        "ce15.webp"
+        "CAFEZIN/IMG-20261228-WA0013.jpg",
+        "CAFEZIN/IMG-20261228-WA0017.jpg",
+        "CAFEZIN/IMG-20261228-WA0016.jpg",
+        "CAFEZIN/IMG-20261228-WA0015.jpg",
+        "CAFEZIN/IMG-20261228-WA0014.jpg",
+        "CAFEZIN/IMG-20261228-WA0018.jpg"
       ]
     },
     {
