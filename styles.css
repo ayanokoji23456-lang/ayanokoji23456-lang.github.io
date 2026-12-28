@@ -390,6 +390,14 @@ img {
             fill: #42634a;
         }
 
+        .banner-action:nth-child(4) svg {
+            fill: none;
+            stroke: #42634a;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            stroke-width: 2;
+        }
+
         .banner-address {
             max-width: 190px;
             border-color: transparent;
