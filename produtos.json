@@ -794,9 +794,17 @@
       ]
     },
     {
-      "titulo": "Cesta infantilpersonalizada",
+      "titulo": "Cesta infantil personalizada",
       "descricao": "Cesta com balão personalizado, batata, suquinho, pelúcia de chaveiro, Kinder bueno e doces variados(fini, bolachas ou bombons.",
       "preco": 130,
+      "imagens": [
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.27.34.jpeg"
+      ]
+    },
+    {
+      "titulo": "Cesta Envelope com Balão e Pelúcia",
+      "descricao": "Cesta com buque de estromélias, Ferrero Rocher com 8 bombons, balão personalizado e pelúcia. Encomende com 2 dias de antecedência.",
+      "preco": 138,
       "imagens": [
         "ce0.webp",
         "ce01.webp",
@@ -819,17 +827,7 @@
       "descricao": "Cesta envelope com buquê de astromelias, pelúcia variadas, Kinder bueno e embrulho transparente com laço.",
       "preco": 135,
       "imagens": [
-        "floricultura files/IMG-20261228-WA0010.jpg",
-        "floricultura files/IMG-20261228-WA0011.jpg"
-      ]
-    },
-    {
-      "titulo": "Cesta Envelope com pelúcia",
-      "descricao": "Cesta envelope com buquê de astromelias, pelúcia variadas, Kinder bueno e embrulho transparente com laço.",
-      "preco": 135,
-      "imagens": [
-        "floricultura files/IMG-20261228-WA0010.jpg",
-        "floricultura files/IMG-20261228-WA0011.jpg"
+        "floricultura files/IMG-20261228-WA0010.jpg"
       ]
     },
     {
