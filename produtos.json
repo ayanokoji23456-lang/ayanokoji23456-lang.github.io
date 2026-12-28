@@ -421,6 +421,42 @@
         ]
       },
       {
+        "titulo": "Buquê de Astromélias e Gérberas",
+        "descricao": "Buquê de gerberas, astromelias e mosquitinho.",
+        "preco": 70,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.33.07.jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.33.07(1).jpeg"
+        ]
+      },
+      {
+        "titulo": "Buquê de rosas e flores mistas",
+        "descricao": "Buquê com 5 rosas, astromelia branca, astromelia rosa, ruscus, mosquitinho, tango e tuia.",
+        "preco": 142,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.40.24.jpeg"
+        ]
+      },
+      {
+        "titulo": "Buquê de rosas com mosquitinho",
+        "descricao": "Buquê de rosas com mosquitinho.",
+        "preco": 130,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.33.07.jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.33.07(1).jpeg"
+        ]
+      },
+
+      {
+        "titulo": "Buquê de girassol e flores brancas",
+        "descricao": "Buquê de girassol, mosquitinho, astromelias, rosas, ruscus e avencão",
+        "preco": 150,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.42.37.jpeg"
+        ]
+      },
+
+      {
         "titulo": "Buquê de girassóis",
         "descricao": "Buquê com girassóis, mosquitinho, avencão e aspargo.",
         "preco": 130,
