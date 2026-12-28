@@ -378,8 +378,11 @@
           "buque de lírio/whatsapp image 2026-09-10 at 18.34.58(1).webp",
           "buque de lírio/whatsapp image 2026-09-10 at 18.34.57.webp",
           "buque de lírio/whatsapp image 2026-09-10 at 18.34.58.webp",
-          "buque de lírio/whatsapp image 2026-09-10 at 18.34.59(1).webp",
           "buque de lírio/whatsapp image 2026-09-10 at 18.34.59(2).webp",
+          "floricultura files/WhatsApp Image 2026-12-28 at 13.43.51.jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 13.43.51(1).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 13.43.51(2).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 13.43.51(3).jpeg",
           "buque de lírio/whatsapp image 2026-09-10 at 18.34.59.webp"
         ]
       },
@@ -1210,6 +1213,41 @@
         "floricultura files/1790019081154-1b94f9215f.webp",
         "floricultura files/1790606701530-47b9ae9de1.webp",
         "floricultura files/1790606701530-9e26077376.webp"
+      ]
+    },
+    {
+      "titulo": "Buquê temático",
+      "descricao": "Buquês temático com flores naturais e impressão.",
+      "preco": "Sob orçamento",
+      "imagens": [
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.33.45.jpeg",
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.33.46.jpeg"
+      ]
+    },
+    {
+      "titulo": "Buquê de time",
+      "descricao": "Buquês personalizados de time com flores naturais e impressão.",
+      "preco": "Sob orçamento",
+      "imagens": [
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.34.42(1).jpeg",
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.34.42.jpeg"
+      ]
+    },
+    {
+      "titulo": "Buquê dtemático",
+      "descricao": "Buquês personalizados com flores naturais e impressão.",
+      "preco": "Sob orçamento",
+      "imagens": [
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.35.43.jpeg",
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.35.43(1).jpeg"
+      ]
+    },
+    {
+      "titulo": "Foto polaroide personalizada",
+      "descricao": "Foto na moldura Polaroide impressa. Evite sol direto, luzes muito fortes próximas e fontes de calor. Raios UV aceleram o desbotamento e alteram os tons.",
+      "preco": 2,
+      "imagens": [
+        "floricultura files/WhatsApp Image 2026-12-28 at 13.35.43.jpeg"
       ]
     }
   ],
