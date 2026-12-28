@@ -322,11 +322,10 @@ img {
         .banner-eyebrow {
             display: none;
         }
-
         .banner h1 {
-            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-family: 'Oswald', sans-serif;
             font-size: clamp(2.8rem, 4.1vw, 4.2rem);
-            font-weight: 600;
+            font-weight: 700;
             line-height: .94;
             letter-spacing: -.03em;
             margin-bottom: 1rem;
