@@ -335,7 +335,9 @@ img {
         }
 
         .banner p {
+            font-family: 'Oswald', sans-serif;
             font-size: clamp(.98rem, 1.25vw, 1.15rem);
+            font-weight: 600;
             max-width: 470px;
             margin: 0 0 1.15rem;
             opacity: .94;
