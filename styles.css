@@ -324,10 +324,10 @@ img {
         }
         .banner h1 {
             font-family: 'Cormorant Garamond', Georgia, serif;
-            font-size: clamp(2.8rem, 4.1vw, 4.2rem);
-            font-weight: 600;
+            font-size: clamp(30px, 4vw, 46px);
+            font-weight: 700;
             line-height: 1;
-            letter-spacing: -.03em;
+            letter-spacing: normal;
             margin-bottom: 1rem;
             max-width: 580px;
             text-transform: none;
@@ -734,7 +734,7 @@ img {
             }
             .banner-content { width: 100%; margin: 0; }
             .banner-eyebrow { display: none; }
-            .banner h1 { font-size: 2.45rem; line-height: .98; margin-bottom: .9rem; }
+            .banner h1 { font-size: clamp(30px, 4vw, 46px); line-height: 1; margin-bottom: .9rem; }
             .banner p { display: block; font-size: 1rem; margin-bottom: 1rem; }
             .banner-actions { gap: .5rem; }
             .banner-action { min-height: 44px; padding: .55rem .8rem; font-size: .85rem; }
