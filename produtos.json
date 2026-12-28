@@ -478,14 +478,16 @@
         ]
       },
       {
-        "titulo": "Buquê de Astromélias e Rosas Rosas",
+        "titulo": "Buquê de Astromélias e Rosas",
         "descricao": "Buquê com astromélias brancas, astromélias rosas, rosas cor-de-rosa e mosquitinho.",
         "preco": 85,
         "imagens": [
-          "floricultura files/roge.webp",
-          "floricultura files/roge1.webp",
-          "floricultura files/ult.webp",
-          "floricultura files/ult2.webp"
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(1)",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(2)",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(3)",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(4)",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(5)"
         ]
       },
       {
@@ -739,6 +741,45 @@
         "floricultura files/1790018440634-ce5c2d7e7c.webp",
         "floricultura files/1790018440634-bc10d29b5e.webp",
         "floricultura files/1790018440634-d11297df39.webp"
+      ]
+    },
+    {
+      "titulo": "Cesta infantilpersonalizada",
+      "descricao": "Cesta com balão personalizado, batata, suquinho, pelúcia de chaveiro, Kinder bueno e doces variados(fini, bolachas ou bombons.",
+      "preco": 130,
+      "imagens": [
+        "ce0.webp",
+        "ce01.webp",
+        "ce02.webp",
+        "ce03.webp",
+        "ce04.webp",
+        "ce05.webp"
+      ]
+    },
+    {
+      "titulo": "Cesta Envelope e pelúcia",
+      "descricao": "Cesta envelope com Ferrero Rocher com 8 bombons e pelúcias variadas.",
+      "preco": 135,
+      "imagens": [
+        "floricultura files/IMG-20261228-WA0009.jpg"
+      ]
+    },
+    {
+      "titulo": "Cesta flores com pelúcia",
+      "descricao": "Cesta envelope com buquê de astromelias, pelúcia variadas, Kinder bueno e embrulho transparente com laço.",
+      "preco": 135,
+      "imagens": [
+        "floricultura files/IMG-20261228-WA0010.jpg",
+        "floricultura files/IMG-20261228-WA0011.jpg"
+      ]
+    },
+    {
+      "titulo": "Cesta Envelope com pelúcia",
+      "descricao": "Cesta envelope com buquê de astromelias, pelúcia variadas, Kinder bueno e embrulho transparente com laço.",
+      "preco": 135,
+      "imagens": [
+        "floricultura files/IMG-20261228-WA0010.jpg",
+        "floricultura files/IMG-20261228-WA0011.jpg"
       ]
     },
     {
