@@ -16,6 +16,14 @@
         ]
       },
       {
+        "titulo": "BBuquê de rosas e astromelias",
+        "descricao": "Buquê de rosas, astromelias, mosquitinho e finalizado com fita de cetim.",
+        "preco": "Sob orçamento",
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.56.38.jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê de Rosas e Flores do Campo",
         "descricao": "Buquê de rosas, mini rosas, mix de flores do campo, mosquitinho, folhagem seca marrom, eucalipto e finalizado com fita de cetim.",
         "preco": "Sob orçamento",
@@ -347,6 +355,15 @@
         ]
       },
       {
+        "titulo": "Buquê de tradicional com balão",
+        "descricao": "Buquê de rosas, ruscus, aspargo e mosquitinho + balão de coração metalizado, ou balão personalizado.",
+        "preco": 138,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.56.39.jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.56.39(1).jpeg"
+        ]
+      },
+      {
         "titulo": "Buquê de Lírios variados",
         "descricao": "Buquê com 3 hastes de lírio de São José e composição personalizada.",
         "preco": 140,
@@ -414,15 +431,6 @@
         ]
       },
       {
-        "titulo": "Buquê de girassol e eucalipto",
-        "descricao": "Buquê com girassol, flores do campo, mosquitinho e eucalipto.",
-        "preco": 45,
-        "imagens": [
-          "buque de girassol/whatsapp image 2026-09-10 at 18.38.04(1).webp",
-          "buque de girassol/whatsapp image 2026-09-10 at 18.38.04.webp"
-        ]
-      },
-      {
         "titulo": "Buquê Van Gogh",
         "descricao": "Buquê inspirado no tema \"Noite Estrelada\" com girassol, rosas, mosquitinho, eucalipto, arte impressa ou composição variada.",
         "preco": 50,
@@ -482,12 +490,12 @@
         "descricao": "Buquê com astromélias brancas, astromélias rosas, rosas cor-de-rosa e mosquitinho.",
         "preco": 85,
         "imagens": [
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52",
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(1)",
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(2)",
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(3)",
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(4)",
-          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(5)"
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52.jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(1).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(2).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(3).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(4).jpeg",
+          "floricultura files/WhatsApp Image 2026-12-28 at 11.57.52(5).jpeg"
         ]
       },
       {
@@ -508,10 +516,9 @@
         "preco": 110,
         "imagens": [
           "floricultura files/astroge3.webp",
-          "floricultura files/astroge2.webp",
-          "floricultura files/astroge1.webp",
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.05.49.jpeg",
           "floricultura files/astroge4.webp",
-          "floricultura files/astroge5.webp"
+          "floricultura files/WhatsApp Image 2026-12-28 at 12.05.49(1).jpeg"
         ]
       }
     ],
