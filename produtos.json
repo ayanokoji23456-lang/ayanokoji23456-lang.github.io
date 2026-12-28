@@ -16,7 +16,7 @@
         ]
       },
       {
-        "titulo": "BBuquê de rosas e astromelias",
+        "titulo": "Buquê de rosas e astromelias",
         "descricao": "Buquê de rosas, astromelias, mosquitinho e finalizado com fita de cetim.",
         "preco": "Sob orçamento",
         "imagens": [
@@ -247,6 +247,14 @@
         "imagens": [
           "floricultura files/1790011393912-be312b23f9.webp",
           "floricultura files/1790011393913-18cd83ab4a.webp"
+        ]
+      },
+      {
+        "titulo": "Mini buquê personalizado",
+        "descricao": "Mini buquê com 3 rosas, mosquitinho e impressão personalizável",
+        "preco": 48,
+        "imagens": [
+          "floricultura files/WhatsApp Image 2026-12-28 at 13.06.34(1).jpeg"
         ]
       },
       {
